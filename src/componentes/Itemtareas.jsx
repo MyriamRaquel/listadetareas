@@ -1,13 +1,11 @@
 import { IoTrash } from "react-icons/io5";
-const Itemtareas = () => {
+const Itemtareas = ({tarea, borrarTarea}) => {
   return (
-    <li className="list-group-item d-flex justify-content-between align-item-center">Tarea 1
-      <button className="btn btn-danger">
+    <li className="list-group-item d-flex justify-content-between align-item-center">{tarea}
+      <button className="btn btn-danger" onClick={()=>borrarTarea(tarea)}>
         <IoTrash />
       </button>
     </li>
   );
 };
 export default Itemtareas;
-
-
